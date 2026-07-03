@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 
 import 'core/theme.dart';
+import 'core/localization.dart';
 import 'providers/auth_provider.dart';
 import 'ui/auth/login_screen.dart';
 import 'ui/main_scaffold.dart';
@@ -11,6 +13,7 @@ void main() {
     MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (_) => AuthProvider()),
+        ChangeNotifierProvider(create: (_) => LocaleProvider()),
       ],
       child: const P2PApp(),
     ),
@@ -43,10 +46,22 @@ class _P2PAppState extends State<P2PApp> {
 
   @override
   Widget build(BuildContext context) {
+    final localeProvider = Provider.of<LocaleProvider>(context);
     return MaterialApp(
       title: 'P2P USDT App',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
+      locale: localeProvider.locale,
+      supportedLocales: const [
+        Locale('en', ''),
+        Locale('am', ''),
+      ],
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
       home: _buildHome(),
     );
   }

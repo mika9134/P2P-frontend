@@ -1,0 +1,19 @@
+{
+  "login": "ግባ",
+  "email": "ኢሜይል",
+  "password": "የይለፍ ቃል",
+  "register": "ተመዝገብ",
+  "phone": "ስልክ ቁጥር",
+  "p2p_market": "የP2P ገበያ",
+  "buy": "ግዛ",
+  "sell": "ሽጥ",
+  "create_offer": "ማስታወቂያ ፍጠር",
+  "crypto_amount": "የክሪፕቶ መጠን",
+  "fiat_amount": "የፊያት መጠን",
+  "payment_method": "የክፍያ አማራጭ",
+  "terms": "ውሎች",
+  "trade_fee": "የግብይት ክፍያ",
+  "escrow_release": "ኤስክሮው ልቀቅ",
+  "language": "ቋንቋ",
+  "invalid_phone": "ትክክለኛ ያልሆነ የኢትዮጵያ ስልክ ቁጥር (+251...)"
+}

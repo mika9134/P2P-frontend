@@ -10,6 +10,9 @@ class Trade {
   final DateTime expiresAt;
   final DateTime createdAt;
 
+  final double? platformFeeAmount;
+  final double? platformFeePercentage;
+
   Trade({
     required this.id,
     required this.offerId,
@@ -21,6 +24,8 @@ class Trade {
     required this.status,
     required this.expiresAt,
     required this.createdAt,
+    this.platformFeeAmount,
+    this.platformFeePercentage,
   });
 
   factory Trade.fromJson(Map<String, dynamic> json) {
@@ -35,6 +40,12 @@ class Trade {
       status: json['status'] as String,
       expiresAt: DateTime.parse(json['expires_at'] as String),
       createdAt: DateTime.parse(json['created_at'] as String),
+      platformFeeAmount: json['platform_fee_amount'] != null
+          ? double.parse(json['platform_fee_amount'].toString())
+          : null,
+      platformFeePercentage: json['platform_fee_percentage'] != null
+          ? double.parse(json['platform_fee_percentage'].toString())
+          : null,
     );
   }
 }

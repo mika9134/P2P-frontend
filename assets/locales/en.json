@@ -1,0 +1,19 @@
+{
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "register": "Register",
+  "phone": "Phone Number",
+  "p2p_market": "P2P Market",
+  "buy": "Buy",
+  "sell": "Sell",
+  "create_offer": "Create Offer",
+  "crypto_amount": "Crypto Amount",
+  "fiat_amount": "Fiat Amount",
+  "payment_method": "Payment Method",
+  "terms": "Terms",
+  "trade_fee": "Trade Fee",
+  "escrow_release": "Release Escrow",
+  "language": "Language",
+  "invalid_phone": "Invalid Ethiopian phone number (+251...)"
+}
